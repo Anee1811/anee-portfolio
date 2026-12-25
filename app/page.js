@@ -672,7 +672,7 @@ export default function Home() {
       </p>
 
       <a
-        href="mailto:your-email@example.com"
+        href="aneepatel770@gmail.com"
         className="contact-email-button"
       >
         <span>✉</span>
@@ -684,7 +684,7 @@ export default function Home() {
     <div className="contact-info-grid">
 
       <a
-        href="mailto:your-email@example.com"
+        href="aneepatel770@gmail.com"
         className="contact-info-card"
       >
         <div className="contact-info-icon">✉</div>
