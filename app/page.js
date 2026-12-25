@@ -104,7 +104,7 @@ export default function Home() {
           <div className="profile-glow">
             <div className="profile-frame">
               <Image
-                src="/a_sign.jpeg"
+                src="/A-pic.jpeg"
                 alt="Anee - AI and Machine Learning Engineer"
                 width={420}
                 height={520}
