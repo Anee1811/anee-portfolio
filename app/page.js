@@ -672,7 +672,7 @@ export default function Home() {
       </p>
 
       <a
-        href="aneepatel770@gmail.com"
+        href="mailto:aneepatel770@gmail.com"
         className="contact-email-button"
       >
         <span>✉</span>
@@ -684,7 +684,7 @@ export default function Home() {
     <div className="contact-info-grid">
 
       <a
-        href="aneepatel770@gmail.com"
+        href="mailto:aneepatel770@gmail.com"
         className="contact-info-card"
       >
         <div className="contact-info-icon">✉</div>
@@ -696,7 +696,7 @@ export default function Home() {
       </a>
 
       <a
-        href="https://www.linkedin.com/"
+        href="https://www.linkedin.com/in/gjcom23-aap7020"
         target="_blank"
         rel="noopener noreferrer"
         className="contact-info-card"
@@ -710,7 +710,7 @@ export default function Home() {
       </a>
 
       <a
-        href="https://github.com/"
+        href="https://github.com/Anee1811"
         target="_blank"
         rel="noopener noreferrer"
         className="contact-info-card"
@@ -748,7 +748,7 @@ export default function Home() {
 
       <div className="footer-socials">
         <a
-          href="https://www.linkedin.com/"
+          href="https://www.linkedin.com/in/gjcom23-aap7020"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="LinkedIn"
@@ -757,7 +757,7 @@ export default function Home() {
         </a>
 
         <a
-          href="https://github.com/"
+          href="https://github.com/Anee1811"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="GitHub"
@@ -766,7 +766,7 @@ export default function Home() {
         </a>
 
         <a
-          href="mailto:your-email@example.com"
+          href="mailto:aneepatel770@gmail.com"
           aria-label="Email"
         >
           @
@@ -797,7 +797,7 @@ export default function Home() {
       </p>
 
       <a
-        href="mailto:your-email@example.com"
+        href="mailto:aneepatel770@gmail.com"
         className="footer-contact-link"
       >
         Get in Touch ↗
